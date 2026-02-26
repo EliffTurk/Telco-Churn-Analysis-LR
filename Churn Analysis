@@ -1,2 +1,12 @@
 README.md
 Telco Customer Churn Analysis with PySpark & Logistic Regression
+
+
+This project uses the Telco Customer Churn dataset.
+
+Source: Kaggle
+Link: https://www.kaggle.com/blastchar/telco-customer-churn
+Records: 7,043 customers
+Features: demographics, services, billing, contract type, churn status
+
+Note: The dataset is publicly available on Kaggle and used for educational purposes.
